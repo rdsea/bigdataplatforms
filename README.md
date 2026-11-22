@@ -1,5 +1,15 @@
 # CS-E4640 Big Data Platforms
 
+<span style="color:red">
+[!WARNING]
+The lifetime of the course CS-E4640 was ended in 2027. 
+</span>
+
+> The material here will not be updated. We will only fix existing tutorial code if needed.
+>See the new course [Principles and Techniques of Data Platforms](https://github.com/rdsea/POD), 2027 - 
+
+----
+
 This GIT hosts material for [the course Big Data Platforms](https://mycourses.aalto.fi/course/view.php?id=41028) within Aalto University. The intended users are Aalto students participating in the Big Data Platforms.
 
 ## Contents

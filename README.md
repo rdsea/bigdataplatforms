@@ -2,11 +2,12 @@
 
 <span style="color:red">
 [!WARNING]
-The lifetime of the course CS-E4640 was ended in 2027. 
+The lifetime of the course CS-E4640 was ended in 2027.
 </span>
 
-> The material here will not be updated. We will only fix existing tutorial code if needed.
->See the new course [Principles and Techniques of Data Platforms](https://github.com/rdsea/POD), 2027 - 
+> The material here will not be updated.
+> Tutorial code is moved to [data platform tutorials](https://github.com/rdsea/dataplatformtutorials).
+> Check our new course [Principles and Techniques of Data Platforms](https://github.com/rdsea/POD), 2027 -
 
 ----
 

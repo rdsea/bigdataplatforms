@@ -2,7 +2,7 @@
 
 <span style="color:red">
 [!WARNING]
-The lifetime of the course CS-E4640 was ended in 2027.
+The lifetime of the course CS-E4640 was ended in 2026.
 </span>
 
 > The material here will not be updated.
